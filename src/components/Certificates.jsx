@@ -3,18 +3,7 @@ import { motion, useInView } from 'framer-motion';
 import CertificateCard from './CertificateCard';
 import CertificateModal from './CertificateModal';
 
-const certificates = [
-  { id: 1, title: 'Fundamentals of Python Programming', image: '/assets/certificates/cert1.jpeg' },
-  { id: 2, title: 'GitHub Workshop at CIT', image: '/assets/certificates/cert2.jpeg' },
-  { id: 3, title: 'InternMania by ATSpeaks', image: '/assets/certificates/cert3.jpeg' },
-  { id: 4, title: 'MATLAB Onramp Course', image: '/assets/certificates/cert4.jpeg' },
-  { id: 5, title: 'Data Science Foundations Fundamentals : LinkedIn', image: '/assets/certificates/cert5.jpeg' },
-  { id: 6, title: 'HTML Certificate from Unstop', image: '/assets/certificates/cert6.jpeg' },
-  { id: 7, title: 'SRM Hackathon Finals', image: '/assets/certificates/cert7.jpeg' },
-  { id: 8, title: 'Deploying AI at the Edge Workshop', image: '/assets/certificates/cert8.jpeg' },
-  { id: 9, title: "LICET's Xplore '26", image: '/assets/certificates/cert9.jpeg' },
-  { id: 10, title: 'Python NeoColab', image: '/assets/certificates/cert10.jpg' },
-];
+const certificates = [];
 
 export default function Certificates() {
   const ref = useRef(null);
