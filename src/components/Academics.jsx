@@ -2,12 +2,12 @@ import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 
 const timelineData = [
-  { label: 'CLASS X', value: '489', sub: '/ 500 · 97.8%' },
-  { label: 'CLASS XII', value: '588', sub: '/ 600 · 98%' },
-  { label: 'TNEA CUTOFF', value: '198', sub: '/ 200' },
-  { label: 'SEM 1 SGPA', value: '8.95', sub: '/ 10 SGPA' },
-  { label: 'SEM 2 SGPA', value: '9.55', sub: '/ 10 SGPA' },
   { label: 'OVERALL CGPA', value: '9.26', sub: '/ 10 CGPA' },
+  { label: 'SEM 2 SGPA', value: '9.55', sub: '/ 10 SGPA' },
+  { label: 'SEM 1 SGPA', value: '8.95', sub: '/ 10 SGPA' },
+  { label: 'TNEA CUTOFF', value: '198', sub: '/ 200' },
+  { label: 'CLASS XII', value: '588', sub: '/ 600 · 98%' },
+  { label: 'CLASS X', value: '489', sub: '/ 500 · 97.8%' },
 ];
 
 export default function Academics() {
