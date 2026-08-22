@@ -12,7 +12,7 @@ const skillCategories = [
   },
   {
     label: 'TOOLS',
-    skills: ['Git', 'GitHub', 'VS Code'],
+    skills: ['Git', 'GitHub', 'VS Code', 'Antigravity'],
   },
   {
     label: 'PROBLEM SOLVING & FOCUS',
