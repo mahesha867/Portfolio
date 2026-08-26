@@ -2,7 +2,6 @@ import { useRef, useState } from 'react';
 
 export default function CertificateCard({ cert, index, onClick }) {
   const cardRef = useRef(null);
-  const [transform, setTransform] = useState('');
   const [isHovered, setIsHovered] = useState(false);
   const [imgError, setImgError] = useState(false);
 
@@ -11,9 +10,7 @@ export default function CertificateCard({ cert, index, onClick }) {
     const rect = cardRef.current.getBoundingClientRect();
     const x = (e.clientX - rect.left) / rect.width - 0.5;
     const y = (e.clientY - rect.top) / rect.height - 0.5;
-    setTransform(
-      `perspective(800px) rotateY(${x * 10}deg) rotateX(${-y * 10}deg) translateZ(15px)`
-    );
+    cardRef.current.style.transform = `perspective(800px) rotateY(${x * 10}deg) rotateX(${-y * 10}deg) translateZ(15px)`;
   };
 
   const handleTouchMove = (e) => {
@@ -21,13 +18,13 @@ export default function CertificateCard({ cert, index, onClick }) {
     const rect = cardRef.current.getBoundingClientRect();
     const x = (e.touches[0].clientX - rect.left) / rect.width - 0.5;
     const y = (e.touches[0].clientY - rect.top) / rect.height - 0.5;
-    setTransform(
-      `perspective(800px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg) translateZ(10px)`
-    );
+    cardRef.current.style.transform = `perspective(800px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg) translateZ(10px)`;
   };
 
   const resetTransform = () => {
-    setTransform('');
+    if (cardRef.current) {
+      cardRef.current.style.transform = '';
+    }
     setIsHovered(false);
   };
 
@@ -44,7 +41,6 @@ export default function CertificateCard({ cert, index, onClick }) {
       onTouchEnd={resetTransform}
       style={{
         cursor: 'pointer',
-        transform: transform,
         transition: 'transform 0.2s ease-out, box-shadow 0.3s ease, border-color 0.3s ease',
         border: `1px solid ${isHovered ? 'rgba(255,255,255,0.18)' : 'rgba(255,255,255,0.06)'}`,
         background: isHovered ? 'rgba(255,255,255,0.03)' : 'rgba(255,255,255,0.01)',

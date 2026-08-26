@@ -1,12 +1,12 @@
 import { useRef, useState } from 'react';
-import { motion, useInView } from 'framer-motion';
+import { motion, useInView, AnimatePresence } from 'framer-motion';
 import CertificateCard from './CertificateCard';
 import CertificateModal from './CertificateModal';
 
 const certificates = [
   { id: 1, title: 'Expedition 404 at CIT', image: '/assets/certificates/cert1.jpeg' },
   { id: 2, title: 'Edge AI Workshop', image: '/assets/certificates/cert2.png' },
-  { id: 3, title: 'SRM Hackathon Finals', image: '/assets/certificates/cert3.png' },
+  { id: 3, title: 'SRM Hackathon Finals', image: '/assets/certificates/cert3.jpg' },
   { id: 4, title: 'Getting started with UiPath Studio Web', image: '/assets/certificates/cert4.png' },
   { id: 5, title: 'Variables and Arguments of Studio Web', image: '/assets/certificates/cert5.png' },
   { id: 6, title: 'Control Flow in Studio Web', image: '/assets/certificates/cert6.png' },
@@ -22,6 +22,13 @@ export default function Certificates() {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: '-100px' });
   const [selectedIndex, setSelectedIndex] = useState(null);
+
+  const handleHover = (index) => {
+    if (certificates[index]?.image) {
+      const img = new Image();
+      img.src = certificates[index].image;
+    }
+  };
 
   return (
     <section id="certificates" className="section" ref={ref}>
@@ -52,6 +59,7 @@ export default function Certificates() {
             initial={{ opacity: 0, y: 20 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.6, delay: 0.1 + i * 0.05 }}
+            onMouseEnter={() => handleHover(i)}
           >
             <CertificateCard
               cert={cert}
@@ -62,15 +70,17 @@ export default function Certificates() {
         ))}
       </div>
 
-      {/* Modal */}
-      {selectedIndex !== null && (
-        <CertificateModal
-          certificates={certificates}
-          currentIndex={selectedIndex}
-          onClose={() => setSelectedIndex(null)}
-          onNavigate={(idx) => setSelectedIndex(idx)}
-        />
-      )}
+      {/* Modal with AnimatePresence */}
+      <AnimatePresence>
+        {selectedIndex !== null && (
+          <CertificateModal
+            certificates={certificates}
+            currentIndex={selectedIndex}
+            onClose={() => setSelectedIndex(null)}
+            onNavigate={(idx) => setSelectedIndex(idx)}
+          />
+        )}
+      </AnimatePresence>
 
       {/* Separator */}
       <div className="separator" style={{ marginTop: '5rem' }} />
