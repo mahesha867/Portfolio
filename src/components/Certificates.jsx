@@ -4,16 +4,18 @@ import CertificateCard from './CertificateCard';
 import CertificateModal from './CertificateModal';
 
 const certificates = [
-  { id: 1, title: 'Fundamentals of Python Programming', image: '/assets/certificates/cert1.jpeg' },
-  { id: 2, title: 'GitHub Workshop at CIT', image: '/assets/certificates/cert2.jpeg' },
-  { id: 3, title: 'InternMania by ATSpeaks', image: '/assets/certificates/cert3.jpeg' },
-  { id: 4, title: 'MATLAB Onramp Course', image: '/assets/certificates/cert4.jpeg' },
-  { id: 5, title: 'Data Science Foundations Fundamentals : LinkedIn', image: '/assets/certificates/cert5.jpeg' },
-  { id: 6, title: 'HTML Certificate from Unstop', image: '/assets/certificates/cert6.jpeg' },
-  { id: 7, title: 'SRM Hackathon Finals', image: '/assets/certificates/cert7.jpeg' },
-  { id: 8, title: 'Deploying AI at the Edge Workshop', image: '/assets/certificates/cert8.jpeg' },
-  { id: 9, title: "LICET's Xplore '26", image: '/assets/certificates/cert9.jpeg' },
-  { id: 10, title: 'Python NeoColab', image: '/assets/certificates/cert10.jpg' },
+  { id: 1, title: 'Expedition 404 at CIT', image: '/assets/certificates/cert1.jpeg' },
+  { id: 2, title: 'Edge AI Workshop', image: '/assets/certificates/cert2.png' },
+  { id: 3, title: 'SRM Hackathon Finals', image: '/assets/certificates/cert3.png' },
+  { id: 4, title: 'Getting started with UiPath Studio Web', image: '/assets/certificates/cert4.png' },
+  { id: 5, title: 'Variables and Arguments of Studio Web', image: '/assets/certificates/cert5.png' },
+  { id: 6, title: 'Control Flow in Studio Web', image: '/assets/certificates/cert6.png' },
+  { id: 7, title: 'User Interface Automation with Studio Web', image: '/assets/certificates/cert7.png' },
+  { id: 8, title: 'MongoDB Basics', image: '/assets/certificates/cert8.jpg' },
+  { id: 9, title: 'RAG with MongoDB', image: '/assets/certificates/cert9.jpg' },
+  { id: 10, title: 'Vector Searh Fundamentals', image: '/assets/certificates/cert10.jpg' },
+  { id: 11, title: 'AI Agents with MongoDB', image: '/assets/certificates/cert11.jpg' },
+  { id: 12, title: 'AI Data Strategy with MongoDB', image: '/assets/certificates/cert12.jpg' },
 ];
 
 export default function Certificates() {
