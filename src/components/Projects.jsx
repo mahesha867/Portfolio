@@ -15,7 +15,7 @@ const projects = [
     number: '02',
     title: 'Algorithmic Problem Solving Tracker',
     description:
-      'Personal repository tracking 15+ solved Data Structures and Algorithms problems on LeetCode with time and space complexity analysis.',
+      'Personal repository tracking 30+ solved Data Structures and Algorithms problems on LeetCode with time and space complexity analysis.',
     tech: ['C', 'Python', 'Java', 'DSA'],
     link: 'https://leetcode.com/u/mahesh_a_7/',
   },
