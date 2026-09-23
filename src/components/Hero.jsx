@@ -6,7 +6,7 @@ import HeroScene from './3d/HeroScene';
 const stats = [
   { label: 'CGPA', value: '9.26', sub: '/ 10' },
   { label: 'TNEA CUTOFF', value: '198', sub: '/ 200' },
-  { label: 'LEETCODE', value: '15+', sub: 'SOLVED' },
+  { label: 'LEETCODE', value: '30+', sub: 'SOLVED' },
   { label: 'WORKSHOPS', value: '3+', sub: 'ATTENDED' },
 ];
 
